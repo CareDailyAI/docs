@@ -263,6 +263,7 @@ Read about the subscription parameters in the [GET Narratives API](https://app.c
     "type": 2,
     "operation": 7,
     "organizationId": 316, // required for organization narratives, optional for location narratives
+    "subOrgs": true,       // subscribe to events from sub organizations as well 
     "locationId": 123,     // either locationId or organizationId is required for location narratives
     // optional fields
     "priority": 0,
@@ -283,6 +284,7 @@ Request:
     "type": 3,
     "operation": 3,
     "organizationId": 316,
+    "subOrgs": true,
     "locationId": 123,     // either locationId or organizationId is required
     "name": "dashboard_header",
     // optional fields
@@ -303,6 +305,7 @@ Request:
     "type": 11,
     "operation": 7,
     "organizationId": 316,
+    "subOrgs": false,
     "locationId": 123,     // either locationId or organizationId is required
     // optional fields
     "escalationTypes": [1,2,3],
